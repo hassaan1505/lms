@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University LMS</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- QR Generator -->
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+<div class="auth-wrapper" id="authWrapper">
+
+    <div class="background-shape"></div>
+    <div class="secondary-shape"></div>
+
+    <!-- LOGIN -->
+    <div class="credentials-panel signin">
+        <h2 class="slide-element">Login</h2>
+
+        <form>
+            <div class="field-wrapper slide-element">
+                <input type="text" required>
+                <label>Login ID</label>
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="field-wrapper slide-element">
+                <input type="password" required>
+                <label>Password</label>
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <div class="field-wrapper slide-element">
+                <button class="submit-button">Login</button>
+            </div>
+
+            <div class="switch-link slide-element">
+                <p>New Student?<br>
+                    <a href="#" class="register-trigger">Register via QR</a>
+                </p>
+            </div>
+        </form>
+    </div>
+
+    <div class="welcome-section signin">
+        <h2 class="slide-element">WELCOME BACK!</h2>
+    </div>
+
+    <!-- QR REGISTRATION -->
+    <div class="credentials-panel signup">
+        <h2 class="slide-element">QR Registration</h2>
+
+        <div class="qr-box slide-element">
+            <div id="qrCode"></div>
+            <p>
+                Scan with your mobile to register<br>
+                <strong>Admin approval required</strong>
+            </p>
+        </div>
+
+        <div class="switch-link slide-element">
+            <p>Already registered?<br>
+                <a href="#" class="login-trigger">Sign In</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="welcome-section signup">
+        <h2 class="slide-element">WELCOME!</h2>
+    </div>
+
+</div>
+
+<div class="footer">
+    <p>Made By Hassaan & Haseeb ❤️</p>
+</div>
+
+<!-- JS -->
+<script src="style.js"></script>
+
+</body>
+</html>
